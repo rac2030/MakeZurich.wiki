@@ -6,3 +6,6 @@
 
 # Tutorials or Logs
 - [[Hello Lora with Arduino Pro mini and Microchip RN2483 LoRaWAN modem]]
+
+# Info pages
+- [[Bicycle commuter info page]]

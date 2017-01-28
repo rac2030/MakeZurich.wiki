@@ -10,4 +10,12 @@ Hello MakeZurich!
 ## Box contents
 - [BOX 3 - Bicycle commuter](https://makezurich.ch/box/3/)
 
+# Sensors
+- [[HC SR501 Passive Infrared Sensor (PIR)]]
+- [[HRLV MaxSonar EZ MB1013 Ultrasonic Range Finder]]
+- [[TCRT5000 Infrared Reflective Barrier]]
+
+# Tutorials or Logs
+- [[Hello Lora with Arduino Pro mini and Microchip RN2483 LoRaWAN modem]]
+
 

@@ -6,4 +6,6 @@ Hello MakeZurich!
 
 # Some basic links
 - [Kick-Off slidedeck](https://speakerdeck.com/gonzalocasas/make-zurich-kick-off)
+## Box contents
+- [BOX 3 - Bicycle commuter](https://makezurich.ch/box/3/)
 

@@ -1,3 +1,6 @@
+Plan is to create this tutorial during tryout on Sunday 29th January in the MechArtLab.
+----
+
 # Datasheets
 - [MICROCHIP RN2483](http://ww1.microchip.com/downloads/en/DeviceDoc/50002346B.pdf)
 - [Drazzy RN2483 Breakout Board](http://drazzy.com/e/products/RN2483.php)

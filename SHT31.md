@@ -1,6 +1,13 @@
 # Pinout Sensor on flex cable
 ![Flex cable pinout](https://raw.githubusercontent.com/rac2030/MakeZurich/master/SHT31_flexcable_schematic.png)
-Pullup resistors may be used to reduce noise from PSU 
+Pullup resistors may be used to reduce noise from PSU. On the adafruit breakout they used 10kΩ on SCL, GND and SDA.
+
+Mapping flex PCB to chip PINs
+- VCC = Pin 5 (VDD) + Pin 6 (nRESET)
+- SCL = Pin 4 (T)
+- GND = Pin 2 (R)
+- SDA = Pin 1 (RH)
+
 # Links
 - [Datasheet](https://www.sensirion.com/fileadmin/user_upload/customers/sensirion/Dokumente/2_Humidity_Sensors/Sensirion_Humidity_Sensors_SHT3x_Datasheet_digital.pdf)
 - [Arduino library from Sensirion](https://github.com/Sensirion/arduino-sht)

@@ -10,3 +10,6 @@
 
 # Info pages
 - [[Bicycle commuter info page]]
+
+# Tools
+- [[Tools and IDE for Arduino development]]

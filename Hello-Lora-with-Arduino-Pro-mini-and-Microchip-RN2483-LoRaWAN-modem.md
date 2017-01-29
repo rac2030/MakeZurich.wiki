@@ -1,5 +1,3 @@
-Plan is to create this tutorial during tryout on Sunday 29th January in the MechArtLab.
-----
 
 # Datasheets
 - [MICROCHIP RN2483](http://ww1.microchip.com/downloads/en/DeviceDoc/50002346B.pdf)
@@ -16,3 +14,6 @@ TBW.
 
 # Sample code to send a hello ping to the dashboard
 TBW.
+
+## Maybe helpful links
+- https://github.com/TumThings/ProMini-RN2483

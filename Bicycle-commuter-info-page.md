@@ -6,7 +6,7 @@
 - http://www.stadtentwicklung.berlin.de/verkehr/lenkung/vlb/de/radzaehlungen.shtml
 - [DIY Traffic counter using presure sensor](http://www.tomorrow-lab.com/lab16.php)
 
-# Problem/Challenge of city of Zurich
+# Problem/challenge of city of Zurich
 - An existing loop counter (see existing sensors above) costs CHF 5000 (sensor + installation).
 - Each loop counter actually consists of two loops in order to detect the direction of travel.
 – Sensors use SIM cards and work reliably (traffic via France for some reason–maybe French SIM card or so).

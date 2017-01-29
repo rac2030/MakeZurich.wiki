@@ -1,4 +1,4 @@
-# Pinout Sensor auf flex cable
+# Pinout Sensor on flex cable
 ![Flex cable pinout](https://raw.githubusercontent.com/rac2030/MakeZurich/master/SHT31_flexcable_schematic.png)
 
 # Links

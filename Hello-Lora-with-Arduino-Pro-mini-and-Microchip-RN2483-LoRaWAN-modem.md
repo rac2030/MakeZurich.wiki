@@ -7,7 +7,9 @@ Plan is to create this tutorial during tryout on Sunday 29th January in the Mech
 - [Arduino Pro mini](https://www.arduino.cc/en/Main/arduinoBoardProMini) - Seems we got a 8MHz on the board which means it operates on 3.3V Logic
 
 # Hooking it up
-TBW.
+## Drazzy RN2483
+- Arduino Pro mini: works with HardwareSerial (`Serial`) @ 57600 Baud. Also connected CTS (Black wire)/RTS (DTR - Green wire). Does not seem to work with SoftwareSerial/AltSoftSerial (tried both - behaving very unreliably)
+- (to be tested, currently fails at joining network) using a modified version of TTN library - see https://github.com/kaij/arduino-device-lib.
 
 # Configuring it for TTNZH
 TBW.

@@ -2,9 +2,6 @@
 If you're stuck, ask for help. Consider coming to the MechArtLab.
 For a detailed but less specific introduction, see http://www.instructables.com/class/Arduino-Class/
 
-## OS X: use drivers for FTDI: CP2102 USB VCP Drivers (OS X)
-http://www.silabs.com/products/mcu/pages/usbtouartbridgevcpdrivers.aspx
-
 ## Soldering headers to the Arduino
 Soldering is easy: http://mightyohm.com/files/soldercomic/FullSolderComic_EN.pdf
 
@@ -17,6 +14,9 @@ A good tip is to stick the headers into a breadboard, then place the arduino on 
 ![](https://c1.staticflickr.com/1/256/32559468256_c26e6bf566_z.jpg)
 
 Note that the Arduino is flipped upside down.
+## Installing the driver for the Serial-to-USB adapter
+OS X: use drivers for FTDI: CP2102 USB VCP Drivers (OS X)
+http://www.silabs.com/products/mcu/pages/usbtouartbridgevcpdrivers.aspx
 ## Installing the Arduino IDE
 https://www.arduino.cc/en/Main/Software (cloud or classic)
 ## Configuring the Arduino IDE

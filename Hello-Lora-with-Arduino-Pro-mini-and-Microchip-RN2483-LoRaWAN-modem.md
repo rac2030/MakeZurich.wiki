@@ -16,6 +16,7 @@ For a detailed but less specific introduction, see http://www.instructables.com/
 Soldering is easy: http://mightyohm.com/files/soldercomic/FullSolderComic_EN.pdf
 ## Connecting the Serial-to-USB Adapter
 ![](https://c1.staticflickr.com/1/256/32559468256_c26e6bf566_z.jpg)
+Note that the Arduino is flipped upside down.
 ## Installing the Arduino IDE
 https://www.arduino.cc/en/Main/Software (cloud or classic)
 ## Configuring the Arduino IDE

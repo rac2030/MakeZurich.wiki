@@ -5,7 +5,7 @@
 - [[TCRT5000 Infrared Reflective Barrier]]
 - [[SHT31]]
 
-# Tutorials or Logs
+# Tutorials
 - [[Getting started with the Arduino Pro Mini]]
 - [[Using the Microchip RN2483 via Serial to USB]]
 - [[Hello Lora with Arduino Pro mini and Microchip RN2483]]

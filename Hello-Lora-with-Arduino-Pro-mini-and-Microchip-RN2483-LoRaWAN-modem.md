@@ -6,8 +6,7 @@
 
 # Hooking up the Arduino to the Microchip RN2483 LoRa Module
 ## Drazzy RN2483
-- Arduino Pro mini: works with HardwareSerial (`Serial`) @ 57600 Baud. Also connected CTS (Black wire)/RTS (DTR - Green wire). Does not seem to work with SoftwareSerial/AltSoftSerial (tried both - behaving very unreliably)
-- (to be tested, currently fails at joining network) using a modified version of TTN library - see https://github.com/kaij/arduino-device-lib.
+
 
 # Configuring it for TTNZH
 TBW.

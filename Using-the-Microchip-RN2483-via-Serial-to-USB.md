@@ -17,7 +17,7 @@ GND    <--> GND
 ## Connecting
 E.g. CoolTerm (http://freeware.the-meiers.org/), 56700 baud, parity none, stop bit 1
 ## Configuring ABP
-Get an account, create an application, add a device and get the keys at https://console.thethingsnetwork.org/applications
+Sign up for an account, create an application, add a device and get the keys at https://console.thethingsnetwork.org/applications
 ```
 sys get ver
 sys get hweui

@@ -5,6 +5,8 @@ For a detailed but less specific introduction, see http://www.instructables.com/
 ## Soldering headers to the Arduino
 Soldering is easy: http://mightyohm.com/files/soldercomic/FullSolderComic_EN.pdf
 
+A good tip is to stick the headers into a breadboard, then place the arduino on top and solder one pin on each side at the edge first in order to get a good alignment with the breadboard.
+
 ![](https://c1.staticflickr.com/1/559/32470491201_35aa643c57.jpg)
 ![](https://c1.staticflickr.com/1/389/32470510381_e59510dd1b.jpg)
 ![](https://c1.staticflickr.com/1/488/32552847396_bd8d04321d.jpg)

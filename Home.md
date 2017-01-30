@@ -20,6 +20,7 @@ Hello MakeZurich!
 - [[SHT31]] Temperature and Humidity sensor from Sensirion (Thanks to Matthias Schibli for handing them out to try)
 
 # Tutorials or Logs
+- [[Getting started with the Arduino Pro Mini]]
 - [[Hello Lora with Arduino Pro mini and Microchip RN2483 LoRaWAN modem]]
 
 

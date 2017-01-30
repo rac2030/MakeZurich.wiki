@@ -8,7 +8,7 @@
 If you're stuck, ask for help. Consider coming to the MechArtLab.
 For a detailed but less specific introduction, see http://www.instructables.com/class/Arduino-Class/
 
-## Soldering the Headers to the Arduino
+## Soldering headers to the Arduino
 Soldering is easy: http://mightyohm.com/files/soldercomic/FullSolderComic_EN.pdf
 
 ![](https://c1.staticflickr.com/1/559/32470491201_35aa643c57.jpg)

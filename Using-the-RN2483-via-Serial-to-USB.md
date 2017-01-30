@@ -2,9 +2,8 @@
 This is a simple way to test your LoRa module. Could also be used to send data from a Raspberry Pi.
 ## Wiring
 ## Connecting
-E.g. CoolTerm, 56700 baud
-## Commands
-# Configuring ABP
+E.g. CoolTerm (http://freeware.the-meiers.org/), 56700 baud, parity none, stop bit 1
+## Configuring ABP
 ```
 sys get ver
 sys get hweui
@@ -21,7 +20,7 @@ mac save
 mac join abp
 ```
 
-# Sending a LoRaWAN packet
+## Sending a LoRaWAN packet
 ```
 mac tx uncnf 1 01
 ```

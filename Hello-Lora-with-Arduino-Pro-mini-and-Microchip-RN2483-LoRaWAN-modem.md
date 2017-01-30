@@ -29,6 +29,12 @@ Port > (select USB port)
 Files > Examples > Basics > Blink
 
 Upload (arrow icon)
+## Serial output
+Files > Examples > Analog > AnalogOutSerial
+
+Open the serial monitor (icon top right)
+
+If the output is scrambled, try to set the serial monitor to 4800 baud (instead of 9600)
 
 # Hooking up the Arduino to the Microchip RN2483 LoRa Module
 ## Drazzy RN2483

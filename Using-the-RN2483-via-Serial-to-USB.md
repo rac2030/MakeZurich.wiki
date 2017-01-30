@@ -1,6 +1,7 @@
 ## Why?
 This is a simple way to test your LoRa module. Could also be used to send data from a Raspberry Pi.
 ## Wiring
+```
 RN2483 <--> Serial-to-USB
 TX     <--> RX
 RX     <--> TX
@@ -10,7 +11,7 @@ RTS    <--> CTS
 3V3    <--> VCC
 (NC)
 GND    <--> GND
-
+```
 ## Connecting
 E.g. CoolTerm (http://freeware.the-meiers.org/), 56700 baud, parity none, stop bit 1
 ## Configuring ABP

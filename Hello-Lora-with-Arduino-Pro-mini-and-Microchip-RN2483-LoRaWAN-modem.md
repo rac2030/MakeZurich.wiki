@@ -22,10 +22,12 @@ Note that the Arduino is flipped upside down.
 https://www.arduino.cc/en/Main/Software (cloud or classic)
 ## Configuring the Arduino IDE
 Tools > Board > Arduino Pro or Pro Mini
+
 Port > (select USB port)
 
 ## Running the Blink program
 Files > Examples > Basics > Blink
+
 Upload (arrow icon)
 
 # Hooking up the Arduino to the Microchip RN2483 LoRa Module

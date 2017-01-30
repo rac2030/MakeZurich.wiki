@@ -1,4 +1,3 @@
-## Why?
 This is a simple way to test your LoRa module. Could also be used to send data from a Raspberry Pi.
 ## Prerequisites
 Sign up for an account, create an application and add a device with ABP to get a device id, network key and app key at https://console.thethingsnetwork.org/applications

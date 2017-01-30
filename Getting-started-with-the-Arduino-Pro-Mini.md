@@ -1,0 +1,31 @@
+# Getting started with the Arduino Pro Mini
+If you're stuck, ask for help. Consider coming to the MechArtLab.
+For a detailed but less specific introduction, see http://www.instructables.com/class/Arduino-Class/
+
+## Soldering headers to the Arduino
+Soldering is easy: http://mightyohm.com/files/soldercomic/FullSolderComic_EN.pdf
+
+![](https://c1.staticflickr.com/1/559/32470491201_35aa643c57.jpg)
+![](https://c1.staticflickr.com/1/389/32470510381_e59510dd1b.jpg)
+![](https://c1.staticflickr.com/1/488/32552847396_bd8d04321d.jpg)
+## Connecting the Serial-to-USB Adapter
+![](https://c1.staticflickr.com/1/256/32559468256_c26e6bf566_z.jpg)
+
+Note that the Arduino is flipped upside down.
+## Installing the Arduino IDE
+https://www.arduino.cc/en/Main/Software (cloud or classic)
+## Configuring the Arduino IDE
+Tools > Board > Arduino Pro or Pro Mini
+
+Port > (select USB port)
+
+## Running the Blink program
+Files > Examples > Basics > Blink
+
+Upload (arrow icon)
+## Serial output
+Files > Examples > Analog > AnalogOutSerial
+
+Open the serial monitor (icon top right)
+
+If the output is scrambled, try to set the serial monitor to 4800 baud (instead of 9600)

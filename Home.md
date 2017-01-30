@@ -1,6 +1,7 @@
 Hello MakeZurich!
 
 # Basics
+- [makezurich.ch](https://now.makezurich.ch/)
 - [Kick-Off slidedeck](https://speakerdeck.com/gonzalocasas/make-zurich-kick-off)
 - [[Getting started with the Arduino Pro Mini]]
 - [[Using the Microchip RN2483 via Serial to USB]]

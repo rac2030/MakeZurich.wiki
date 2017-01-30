@@ -5,7 +5,9 @@
 - [Arduino Pro mini](https://www.arduino.cc/en/Main/arduinoBoardProMini) - Seems we got a 8MHz on the board which means it operates on 3.3V Logic
 
 # Getting started with the Arduino Pro Mini
-If you're stuck, ask for help
+If you're stuck, ask for help. Consider coming to the MechArtLab.
+For a detailed but less specific introduction, see http://www.instructables.com/class/Arduino-Class/
+
 ## Soldering the Headers to the Arduino
 ![](https://c1.staticflickr.com/1/559/32470491201_35aa643c57.jpg)
 ![](https://c1.staticflickr.com/1/389/32470510381_e59510dd1b.jpg)
@@ -15,7 +17,7 @@ Soldering is easy: http://mightyohm.com/files/soldercomic/FullSolderComic_EN.pdf
 ## Connecting the Serial-to-USB Adapter
 ![](https://c1.staticflickr.com/1/256/32559468256_c26e6bf566_z.jpg)
 ## Installing the Arduino IDE
-
+https://www.arduino.cc/en/Main/Software (cloud or classic)
 ## Configuring the Arduino IDE
 Tools > Board > Arduino Pro or Pro Mini
 Port > (select USB port)
@@ -23,9 +25,6 @@ Port > (select USB port)
 ## Running the Blink program
 Files > Examples > Basics > Blink
 Upload (arrow icon)
-
-For detailed instructions, see e.g.
-http://www.instructables.com/class/Arduino-Class/
 
 # Hooking up the Arduino to the Microchip RN2483 LoRa Module
 ## Drazzy RN2483

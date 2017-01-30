@@ -7,9 +7,8 @@
 # Getting started with the Arduino Pro Mini
 If you're stuck, ask for help
 ## Soldering the Headers to the Arduino
-
-
-For detailed instructions, see http://mightyohm.com/files/soldercomic/FullSolderComic_EN.pdf
+![](https://c1.staticflickr.com/1/256/32559468256_c26e6bf566_z.jpg)
+Soldering is easy, see http://mightyohm.com/files/soldercomic/FullSolderComic_EN.pdf
 ## Connecting the Serial-to-USB Adapter
 
 ## Installing the Arduino IDE

@@ -5,18 +5,21 @@ This is a simple way to test your LoRa module. Could also be used to send data f
 E.g. CoolTerm, 56700 baud
 ## Commands
 # Configuring ABP
-`sys get ver`
-`sys get hweui`
-`mac reset 868`
-`mac set rx2 3 869525000`
-`mac set nwkskey HERE_YOUR_NETWORK_SESSION_KEY`
-`mac set appskey HERE_YOUR_APP_SESSION_KEY`
-`mac set devaddr HERE_YOUR_DEVADDR`
-`mac set adr off`
-`mac set ar off`
-`mac set pwridx 1`
-`mac set dr 5`
-`mac save`
-`mac join abp`
+```
+sys get ver
+sys get hweui
+mac reset 868
+mac set rx2 3 869525000
+mac set nwkskey HERE_YOUR_NETWORK_SESSION_KEY
+mac set appskey HERE_YOUR_APP_SESSION_KEY
+mac set devaddr HERE_YOUR_DEVADDR
+mac set adr off
+mac set ar off
+mac set pwridx 1
+mac set dr 5
+mac save
+mac join abp
+```
+
 # Sending a LoRaWAN packet
 `mac tx uncnf 1 01`

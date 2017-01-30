@@ -21,6 +21,7 @@ Hello MakeZurich!
 
 # Tutorials or Logs
 - [[Getting started with the Arduino Pro Mini]]
+- [[Using the Microchip RN2483 via Serial to USB]]
 - [[Hello Lora with Arduino Pro mini and Microchip RN2483 LoRaWAN modem]]
 
 

@@ -1,5 +1,7 @@
 ## Why?
 This is a simple way to test your LoRa module. Could also be used to send data from a Raspberry Pi.
+## Before you start
+Sign up for an account, create an application and add a device with ABP to get a device id, network key and app key at https://console.thethingsnetwork.org/applications
 ## Caution
 Make sure your Serial-to-USB adapter is converted to 3V (cut 5V trace, solder 3V jumper)
 ## Wiring
@@ -16,8 +18,8 @@ GND    <--> GND
 ```
 ## Connecting
 E.g. CoolTerm (http://freeware.the-meiers.org/), 56700 baud, parity none, stop bit 1
+
 ## Configuring ABP
-Sign up for an account, create an application, add a device and get the keys at https://console.thethingsnetwork.org/applications
 ```
 sys get ver
 sys get hweui

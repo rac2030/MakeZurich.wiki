@@ -10,6 +10,7 @@ For a detailed but less specific introduction, see http://www.instructables.com/
 
 ## Soldering the Headers to the Arduino
 Soldering is easy: http://mightyohm.com/files/soldercomic/FullSolderComic_EN.pdf
+
 ![](https://c1.staticflickr.com/1/559/32470491201_35aa643c57.jpg)
 ![](https://c1.staticflickr.com/1/389/32470510381_e59510dd1b.jpg)
 ![](https://c1.staticflickr.com/1/488/32552847396_bd8d04321d.jpg)

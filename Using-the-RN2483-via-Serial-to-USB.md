@@ -22,4 +22,6 @@ mac join abp
 ```
 
 # Sending a LoRaWAN packet
-`mac tx uncnf 1 01`
+```
+mac tx uncnf 1 01
+```

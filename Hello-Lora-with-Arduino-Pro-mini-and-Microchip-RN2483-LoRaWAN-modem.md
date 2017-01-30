@@ -4,7 +4,28 @@
 - [Drazzy RN2483 Breakout Board](http://drazzy.com/e/products/RN2483.php)
 - [Arduino Pro mini](https://www.arduino.cc/en/Main/arduinoBoardProMini) - Seems we got a 8MHz on the board which means it operates on 3.3V Logic
 
-# Hooking it up
+# Getting started with the Arduino Pro Mini
+If you're stuck, ask for help
+## Soldering the Headers to the Arduino
+
+
+For detailed instructions, see http://mightyohm.com/files/soldercomic/FullSolderComic_EN.pdf
+## Connecting the Serial-to-USB Adapter
+
+## Installing the Arduino IDE
+
+## Configuring the Arduino IDE
+Tools > Board > Arduino Pro or Pro Mini
+Port > (select USB port)
+
+## Running the Blink program
+Files > Examples > Basics > Blink
+Upload (arrow icon)
+
+For detailed instructions, see e.g.
+http://www.instructables.com/class/Arduino-Class/
+
+# Hooking up the Arduino to the Microchip RN2483 LoRa Module
 ## Drazzy RN2483
 - Arduino Pro mini: works with HardwareSerial (`Serial`) @ 57600 Baud. Also connected CTS (Black wire)/RTS (DTR - Green wire). Does not seem to work with SoftwareSerial/AltSoftSerial (tried both - behaving very unreliably)
 - (to be tested, currently fails at joining network) using a modified version of TTN library - see https://github.com/kaij/arduino-device-lib.

@@ -1,5 +1,7 @@
 ## Why?
 This is a simple way to test your LoRa module. Could also be used to send data from a Raspberry Pi.
+## Caution
+Make sure your Serial-to-USB adapter is converted to 3V (cut 5V trace, solder 3V jumper)
 ## Wiring
 ```
 RN2483 <--> Serial-to-USB

@@ -4,6 +4,8 @@
 - [[HRLV MaxSonar EZ MB1013 Ultrasonic Range Finder]]
 - [[TCRT5000 Infrared Reflective Barrier]]
 - [[SHT31]]
+- [[ublox PAM-7Q (GPS)]]
+- [[SDP620 (Differential pressure sensor)
 
 # Tutorials
 - [[Getting started with the Arduino Pro Mini]]

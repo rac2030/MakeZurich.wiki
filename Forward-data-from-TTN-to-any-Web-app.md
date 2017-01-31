@@ -1,5 +1,3 @@
-(Beta, seems they changed the backend.)
-
 The TTN backend provides a MQTT broker. All examples here can be run from your desktop. Once it works, you could host the same glue code in the cloud, e.g. at Google App Engine.
 
 ## Install Nodejs
@@ -31,4 +29,4 @@ Here, the value is transferred in the body of a POST request.
 
 https://bitbucket.org/tamberg/iotworkshop/src/tip/NodeJS/ttn-ifttt-forwarder.js
 ## Troubleshooting
-Error: Connection refused: Not authorized => (Working on it...)
+Error: Connection refused: Not authorized => Check your keys.

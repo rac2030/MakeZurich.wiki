@@ -1,7 +1,8 @@
 # Wiring
 ![](https://c1.staticflickr.com/1/288/32578575726_22f9d2c1e4_b.jpg)
 
-# Code (by @gnz)
+# Code
+by @gnz
 ```
 #include <rn2483.h>
 #include <SoftwareSerial.h>

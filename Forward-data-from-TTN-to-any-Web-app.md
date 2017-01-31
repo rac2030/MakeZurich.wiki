@@ -16,6 +16,7 @@ With a MQTT client you can subscribe to packets.
 This client just logs incoming packets to your console.
 
 https://github.com/TheThingsNetwork/node-app-sdk/blob/master/src/example.js
+or https://bitbucket.org/tamberg/iotworkshop/src/tip/NodeJS/ttn-mqtt-logger.js
 ## ThingSpeak
 Instead of logging to the console, your MQTT client (aka glue code) can forward packets.
 

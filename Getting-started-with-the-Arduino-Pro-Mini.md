@@ -1,4 +1,3 @@
-# Getting started with the Arduino Pro Mini
 If you're stuck, ask for help. Consider coming to the MechArtLab.
 For a detailed but less specific introduction, see http://www.instructables.com/class/Arduino-Class/
 

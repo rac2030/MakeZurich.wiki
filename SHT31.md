@@ -15,3 +15,7 @@ Mapping flex PCB to chip PINs
 - [Seed Studio breakoutboard schematics and pcb design](https://seeeddoc.github.io/Grove-TempAndHumi_Sensor-SHT31/res/Grove-TempAndHumi_Sensor-SHT31-v1.0_Schematics.zip)
 - [Seed Studio - minimal library and sample code](https://github.com/Seeed-Studio/Grove_SHT31_Temp_Humi_Sensor)
 - [Adafruit breakout guide, schematic and pcb](https://cdn-learn.adafruit.com/downloads/pdf/adafruit-sht31-d-temperature-and-humidity-sensor-breakout.pdf)
+
+# Solder a cable to use it on breadboard
+Sample pictures from Urs Marti
+![Soldered](https://github.com/rac2030/MakeZurich/blob/master/pictures/SHT31_1_soldered.JPG?raw=true)

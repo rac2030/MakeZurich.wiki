@@ -19,3 +19,5 @@ Mapping flex PCB to chip PINs
 # Solder a cable to use it on breadboard
 Sample pictures from Urs Marti
 ![Soldered](https://github.com/rac2030/MakeZurich/blob/master/pictures/SHT31_1_soldered.JPG?raw=true)
+![Hot glued](https://github.com/rac2030/MakeZurich/blob/master/pictures/SHT31_2_hot_glued.JPG?raw=true)
+![Shrinkwrapped](https://github.com/rac2030/MakeZurich/blob/master/pictures/SHT31_3_shrinked_ready_for_testing.JPG?raw=true)

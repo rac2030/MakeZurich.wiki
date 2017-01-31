@@ -6,12 +6,12 @@ Make sure the antenna is screwed to the module before applying power
 ![](https://c1.staticflickr.com/1/288/32578575726_22f9d2c1e4_b.jpg)
 
 ```
-Arduino Pro Mini <--> RN2483
- Pin 2           <--> RST
- Pin 7           <--> TX
- Pin 8           <--> RX
- VCC             <--> 3V3
- GND             <--> GND
+Arduino <--> RN2483
+ Pin 2  <--> RST
+ Pin 7  <--> TX
+ Pin 8  <--> RX
+ VCC    <--> 3V3
+ GND    <--> GND
 ```
 # Code
 by @gnz

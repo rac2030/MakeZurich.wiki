@@ -4,9 +4,14 @@ The TTN backend provides a MQTT broker. All examples here can be run from your d
 
 ## Install Nodejs
 https://nodejs.org/en/
-
+```
+$ node
+```
 (The basic idea of the code below works in any other language, of course.)
-
+## Install ttn
+```
+$ npm install ttn
+```
 ## MQTT Logger
 With a MQTT client you can subscribe to packets.
 

@@ -1,5 +1,5 @@
 # Wiring
-[]!(https://c1.staticflickr.com/1/288/32578575726_22f9d2c1e4_b.jpg)
+![](https://c1.staticflickr.com/1/288/32578575726_22f9d2c1e4_b.jpg)
 
 # Datasheets
 - [MICROCHIP RN2483](http://ww1.microchip.com/downloads/en/DeviceDoc/50002346B.pdf)

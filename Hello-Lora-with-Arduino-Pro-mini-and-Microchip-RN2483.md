@@ -5,5 +5,6 @@
 - [MICROCHIP RN2483](http://ww1.microchip.com/downloads/en/DeviceDoc/50002346B.pdf)
 - [Drazzy RN2483 Breakout Board](http://drazzy.com/e/products/RN2483.php)
 - [Arduino Pro mini](https://www.arduino.cc/en/Main/arduinoBoardProMini) - Seems we got a 8MHz on the board which means it operates on 3.3V Logic
+
 # Links
 - https://github.com/TumThings/ProMini-RN2483

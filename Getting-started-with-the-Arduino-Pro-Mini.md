@@ -33,4 +33,4 @@ Files > Examples > Analog > AnalogOutSerial
 
 Open the serial monitor (icon top right)
 
-If the output is scrambled, try to set the serial monitor to 4800 baud (instead of 9600)
+If the output is scrambled, make sure the serial monitor is set to 9600 baud, and Tools > Processor is set to ATmega382, 3.3V, 8MHz

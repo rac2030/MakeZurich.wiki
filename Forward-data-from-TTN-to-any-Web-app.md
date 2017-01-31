@@ -8,7 +8,7 @@ $ node -v
 (The basic idea of the code below works in any other language, of course.)
 ## Install ttn
 ```
-$ npm install ttn
+$ npm install ttn --save
 ```
 ## MQTT Logger
 With a MQTT client you can subscribe to packets.

@@ -1,8 +1,6 @@
 ## Prerequisites
 Sign up for an account, create an application and add a device with ABP to get a device id, network key and app key at https://console.thethingsnetwork.org/applications
 ## Caution
-Make sure your Serial-to-USB adapter is converted to 3V (cut 5V trace, solder 3V jumper)
-
 Make sure the antenna is screwed to the module before applying power
 # Wiring
 ![](https://c1.staticflickr.com/1/288/32578575726_22f9d2c1e4_b.jpg)

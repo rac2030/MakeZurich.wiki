@@ -18,7 +18,7 @@ Install https://github.com/jpmeijers/RN2483-Arduino-Library
 # Code
 by @gnz
 ```
-#include <rn2483.h>
+#include <rn2xx3.h>
 #include <SoftwareSerial.h>
 
 SoftwareSerial mySerial(7, 8); // RX, TX
@@ -29,7 +29,7 @@ const char *devAddr = "00000000";
 const char *nwkSKey = "00000000000000000000000000000000";
 const char *appSKey = "00000000000000000000000000000000";
 
-rn2483 myLora(mySerial);
+rn2xx3 myLora(mySerial);
 
 // Setup routine runs once when you press reset
 void setup() {

@@ -1,7 +1,7 @@
 ## MQTT Logger
 The TTN backend provides a MQTT broker.
 
-With a MQTT client you can subscribe to packets.
+With a MQTT client you can subscribe to packets. This client just logs them to your console.
 
 https://bitbucket.org/tamberg/iotworkshop/src/tip/NodeJS/ttn-mqtt-logger.js
 ## ThingSpeak

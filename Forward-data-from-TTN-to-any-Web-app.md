@@ -1,6 +1,6 @@
-## MQTT Logger
-The TTN backend provides a MQTT broker.
+The TTN backend provides a MQTT broker. All examples here can be run from your desktop. Once it works, you could host the same glue code in the cloud, e.g. at Google App Engine or Swisscom cloud.
 
+## MQTT Logger
 With a MQTT client you can subscribe to packets. This client just logs them to your console.
 
 https://bitbucket.org/tamberg/iotworkshop/src/tip/NodeJS/ttn-mqtt-logger.js

@@ -1,5 +1,5 @@
 # Pinout Sensor on flex cable
-![Flex cable pinout](https://raw.githubusercontent.com/rac2030/MakeZurich/master/SHT31_flexcable_schematic.png)
+![Flex cable pinout](https://raw.githubusercontent.com/rac2030/MakeZurich/master/pictures/SHT31_flexcable_schematic.png)
 Pullup resistors may be used to reduce noise from PSU. On the adafruit breakout they used 10kΩ on SCL, GND and SDA.
 
 Mapping flex PCB to chip PINs

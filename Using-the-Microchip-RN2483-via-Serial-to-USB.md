@@ -3,6 +3,8 @@ This is a simple way to test your LoRa module. Could also be used to send data f
 Sign up for an account, create an application and add a device with ABP to get a device id, network key and app key at https://console.thethingsnetwork.org/applications
 ## Caution
 Make sure your Serial-to-USB adapter is converted to 3V (cut 5V trace, solder 3V jumper)
+
+Make sure the antenna is screwed to the module before applying power
 ## Wiring
 ```
 RN2483 <--> Serial-to-USB

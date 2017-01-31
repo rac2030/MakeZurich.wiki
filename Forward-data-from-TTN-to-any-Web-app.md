@@ -11,6 +11,8 @@ In the case of ThingSpeak you send a GET (!) request to post data to a ThingSpea
 
 https://bitbucket.org/tamberg/iotworkshop/src/tip/NodeJS/ttn-thingspeak-forwarder.js
 ## IFTTT Maker Channel
-In the case of IFTTT the code looks very similar. Here, the value is transferred in the HTTP request body.
+In the case of IFTTT the code looks very similar.
+
+Here, the value is transferred in the body of a POST request.
 
 https://bitbucket.org/tamberg/iotworkshop/src/tip/NodeJS/ttn-ifttt-forwarder.js

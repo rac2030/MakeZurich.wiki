@@ -17,7 +17,7 @@ On the back of the adapter, cut the 5V trace, then solder a bridge from center t
 
 Note that the Arduino is flipped upside down.
 ## Installing the driver for the Serial-to-USB adapter
-OS X: use drivers for FTDI: CP2102 USB VCP Drivers (OS X)
+CP2102 USB VCP Drivers (seems to be needed for OS X)
 http://www.silabs.com/products/mcu/pages/usbtouartbridgevcpdrivers.aspx
 ## Installing the Arduino Environment (IDE)
 https://www.arduino.cc/en/Main/Software (cloud or classic)

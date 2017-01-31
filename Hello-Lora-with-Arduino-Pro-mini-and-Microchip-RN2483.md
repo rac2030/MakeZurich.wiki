@@ -13,6 +13,8 @@ Arduino <--> RN2483
  VCC    <--> 3V3
  GND    <--> GND
 ```
+# Library
+Install https://github.com/jpmeijers/RN2483-Arduino-Library
 # Code
 by @gnz
 ```

@@ -12,6 +12,7 @@ A good tip is to stick the headers into a breadboard, then place the arduino on 
 ![](https://c1.staticflickr.com/1/488/32552847396_bd8d04321d.jpg)
 ## Converting the Serial-to-USB adapter to 3.3V
 On the back of the adapter, cut the 5V trace, solder a bridge from center to 3V.
+![](https://c1.staticflickr.com/1/780/32239691370_bc14154eb4.jpg)
 ## Wiring the Serial-to-USB adapter
 ![](https://c1.staticflickr.com/1/256/32559468256_c26e6bf566_z.jpg)
 

@@ -31,4 +31,4 @@ Here, the value is transferred in the body of a POST request.
 
 https://bitbucket.org/tamberg/iotworkshop/src/tip/NodeJS/ttn-ifttt-forwarder.js
 ## Troubleshooting
-Error: Connection refused: Not authorized
+Error: Connection refused: Not authorized => Check your keys.

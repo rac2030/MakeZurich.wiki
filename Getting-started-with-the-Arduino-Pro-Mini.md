@@ -19,7 +19,7 @@ Note that the Arduino is flipped upside down.
 ## Installing the driver for the Serial-to-USB adapter
 OS X: use drivers for FTDI: CP2102 USB VCP Drivers (OS X)
 http://www.silabs.com/products/mcu/pages/usbtouartbridgevcpdrivers.aspx
-## Installing the Arduino IDE
+## Installing the Arduino Environment (IDE)
 https://www.arduino.cc/en/Main/Software (cloud or classic)
 ## Configuring the Arduino IDE
 Tools > Board > Arduino Pro or Pro Mini

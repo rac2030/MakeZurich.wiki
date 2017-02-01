@@ -17,6 +17,19 @@ This client just logs incoming packets to your console.
 
 https://github.com/TheThingsNetwork/node-app-sdk/blob/master/src/example.js
 or https://bitbucket.org/tamberg/iotworkshop/src/tip/NodeJS/ttn-mqtt-logger.js
+```
+var ttn = require('ttn');
+
+var appId = 'TTN_APP_ID';
+var accessKey = 'TTN_ACCESS_KEY';
+
+var client = new ttn.Client('eu', appId, accessKey);
+
+client.on('message', function(deviceId, message) {
+  console.log(message.payload_raw);
+});
+```
+Get a TTN_ACCESS_KEY from https://console.thethingsnetwork.org/applications/{TTN_APP_ID}
 ## ThingSpeak
 Instead of logging to the console, your MQTT client (aka glue code) can forward packets.
 

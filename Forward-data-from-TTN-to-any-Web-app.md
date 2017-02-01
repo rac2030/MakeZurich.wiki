@@ -29,7 +29,7 @@ client.on('message', function(deviceId, message) {
   console.log(message.payload_raw);
 });
 ```
-Get a TTN_ACCESS_KEY from https://console.thethingsnetwork.org/applications/{TTN_APP_ID}
+For app ID and keys, see https://console.thethingsnetwork.org/applications
 ## ThingSpeak
 Instead of logging to the console, your MQTT client (aka glue code) can forward packets.
 

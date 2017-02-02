@@ -20,6 +20,11 @@ GND    <--> GND
 ## Connecting
 E.g. CoolTerm (http://freeware.the-meiers.org/), 56700 baud, parity none, stop bit 1
 
+## Does it work?
+```
+sys get ver
+sys get hweui
+```
 ## Configuring ABP
 ```
 sys get ver

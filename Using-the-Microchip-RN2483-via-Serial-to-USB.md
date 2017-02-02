@@ -18,7 +18,14 @@ RTS    <--> CTS
 GND    <--> GND
 ```
 ## Connecting
-E.g. CoolTerm (http://freeware.the-meiers.org/), 56700 baud, parity none, stop bit 1
+* Settings
+  * 56700 Baud
+  * Parity none
+  * Stop Bit 1
+* Tools
+  * CoolTerm (http://freeware.the-meiers.org/) [Tested on OS X]
+  * Minicom (https://www.anavi.org/article/211/) [Tested on Ubuntu]
+  * Work in Progress: Screen
 
 ## Does it work?
 ```

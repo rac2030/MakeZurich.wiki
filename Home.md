@@ -5,7 +5,7 @@ Hello [MakeZurich](https://now.makezurich.ch/)!
 - [[Getting started with the Arduino Pro Mini]]
 - [[Using the Microchip RN2483 via Serial to USB]]
 - [[Hello Lora with Arduino Pro mini and Microchip RN2483]]
-- [[Forward data from TTN to any Web app]]
+- [[Forward data from TTN to any Web app]] (e.g. ThingSpeak, IFTTT)
 
 # Sensors
 - [[HC SR501 Passive Infrared Sensor (PIR)]]

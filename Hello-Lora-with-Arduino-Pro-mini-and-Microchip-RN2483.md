@@ -120,6 +120,12 @@ Sending data from the TTN back-end to the Arduino / sensor.
 #include <SoftwareSerial.h>
 
 SoftwareSerial mySerial(7, 8); // RX, TX
+
+// Copy the following lines from TTN Console -> Devices -> Overview tab -> "EXAMPLE CODE"
+const char *devAddr = "00000000";
+const char *nwkSKey = "00000000000000000000000000000000";
+const char *appSKey = "00000000000000000000000000000000";
+
 rn2xx3 myLora(mySerial);
 
 void setup() {
@@ -128,7 +134,7 @@ void setup() {
  led_on();
 
  // Open serial communications and wait for port to open:
- Serial.begin(57600); //serial port to computer
+ Serial.begin(9600); //serial port to computer
  mySerial.begin(9600); //serial port to radio
  Serial.println("\r\n\r\nStartup RN2483 downlink");
 
@@ -136,7 +142,6 @@ void setup() {
 
  //transmit a startup message
  //myLora.tx("TTN Mapper on TTN Enschede node");
-
  led_off();
  delay(2000);
 }
@@ -175,17 +180,13 @@ void initialize_radio()
  Serial.println("Trying to join TTN");
  bool join_result = false;
 
- //ABP: initABP(String addr, String AppSKey, String NwkSKey);
- join_result = myLora.initABP(“XXXXXXX, “XXXXXXXXXXXXXXXXXXXXXXXXXX", “ XXXXXXXXXXXXXXXXXXXXXXXXXX"); // baxter
-
- //OTAA: initOTAA(String AppEUI, String AppKey);
- //join_result = myLora.initOTAA(“YYYYYYYYYYYYYYY", “YYYYYYYYYYYYYYYYYYYYYYYYYY");
+ join_result = myLora.initABP(devAddr, appSKey, nwkSKey);
 
  while (!join_result)
  {
    Serial.println("Unable to join. Are your keys correct, and do you have TTN coverage?");
    delay(60000); //delay a minute before retry
-   join_result = myLora.init();
+   join_result = myLora.initABP(devAddr, appSKey, nwkSKey);
  }
  send();
 }

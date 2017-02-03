@@ -42,5 +42,7 @@ In the case of IFTTT the code looks very similar.
 Here, the value is transferred in the body of a POST request.
 
 https://bitbucket.org/tamberg/iotworkshop/src/tip/NodeJS/ttn-ifttt-forwarder.js
+## Hosting Nodejs
+If you prefer hosting the node code in the cloud, check https://zeit.co/now/
 ## Troubleshooting
 Error: Connection refused: Not authorized => Check your keys.

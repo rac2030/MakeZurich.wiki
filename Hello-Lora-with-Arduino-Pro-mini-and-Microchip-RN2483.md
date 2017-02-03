@@ -107,14 +107,6 @@ Sending data from the TTN back-end to the Arduino / sensor.
   The appropriate line is "myLora.initABP(XXX);" or "myLora.initOTAA(XXX);"
   When using ABP, it is advised to enable "relax frame count".
 
-  Connect the RN2xx3 as follows:
-  RN2xx3 -- Arduino
-  Uart TX -- 10
-  Uart RX -- 11
-  Reset -- 12
-  Vcc -- 3.3V
-  Gnd -- Gnd
-
   If you use an Arduino with a free hardware serial port, you can replace
   the line "rn2xx3 myLora(mySerial);"
   with     "rn2xx3 myLora(SerialX);"
@@ -127,7 +119,7 @@ Sending data from the TTN back-end to the Arduino / sensor.
 #include <rn2xx3.h>
 #include <SoftwareSerial.h>
 
-SoftwareSerial mySerial(10, 11); // RX, TX
+SoftwareSerial mySerial(7, 8); // RX, TX
 rn2xx3 myLora(mySerial);
 
 void setup() {
@@ -152,10 +144,10 @@ void setup() {
 void initialize_radio()
 {
  //reset rn2483
- pinMode(12, OUTPUT);
- digitalWrite(12, LOW);
+ pinMode(2, OUTPUT);
+ digitalWrite(2, LOW);
  delay(500);
- digitalWrite(12, HIGH);
+ digitalWrite(2, HIGH);
 
  delay(100); //wait for the RN2xx3's startup message
  mySerial.flush();

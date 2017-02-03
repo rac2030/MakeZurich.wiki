@@ -4,9 +4,13 @@ Challenge: Bicycle commuter
 Tasklist:
 
 * Sensors:
+
 ** [DONE] try out GPS (position)
+
 ** [DONE] try out SHT-31 (temp & humidity)
+
 ** try out SDP-610 (differential pressure sensor)
+
 ** try out HRLV-MaxSonar (ultrasonic)
 
 * Hardware:

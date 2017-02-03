@@ -1,3 +1,6 @@
-Challenge: Bicycle commuter
+Challange: Bicycle commuter
 
-Test
+
+Tasklist:
+* Front-end
+# connect nodejs server to TTN data

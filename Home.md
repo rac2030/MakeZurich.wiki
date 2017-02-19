@@ -15,11 +15,9 @@ Hello [MakeZurich](https://now.makezurich.ch/)!
 
 ## Box contents
 - [BOX 3 - Bicycle commuter](https://makezurich.ch/box/3/)
+- [Shopping list (components from all Boxes)](https://gist.github.com/gonzalocasas/50ac8cbd219570a95639369729092362)
 
-## Note on Arduino Pro mini
-- AVCC and AREF seems to be shorted on my pro mini, what effects can this have? According to the datasheet of the MEGA328P this should not be connected. I ordered a similaire some months ago and it had the exact same issue but never got the time to look at it and fix it. The board used seems to be like [this bare PCB](http://s4.electrodragon.com/wp-content/uploads/2012/07/Arduino-Pro-Mini-Bared-PCB-Board-01.jpg) and a soldered closeup with MEGA328P pinout can be seen [here](http://www.dominicdube.com/wp-content/uploads/ArduinoProMini000b.jpg). 
-
-## Untested but listing stuff to try out first
+## Stuff to do in the kits
 - The CP2102 Breakout USB2TTL adapter is per default set to 5V, on the back you can cut the connection from 5V to the middle and make a bridge from 3V3 to the middle in order to use it on 3.3V level
 
 

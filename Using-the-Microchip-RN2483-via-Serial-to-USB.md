@@ -19,7 +19,7 @@ GND    <--> GND
 ```
 ## Connecting
 * Settings
-  * 56700 Baud
+  * 57600 Baud
   * Parity none
   * Stop Bit 1
 * Tools
